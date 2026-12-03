@@ -1,3 +1,4 @@
+# TerraFly
 # Depth Wizard: Single View Height Estimation & 3D Flythrough
 
 > **Smart India Hackathon (SIH 2026)**  
@@ -15,8 +16,8 @@
 ### Standard Git Clone / Cross-Platform Setup (Linux / macOS / Windows)
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/DepthWizard_TerraFly_SIH2026.git
-cd DepthWizard_TerraFly_SIH2026
+git clone https://github.com/<your-username>/TerraFly.git
+cd TerraFly
 
 # 2. Create virtual environment
 python -m venv .venv
@@ -44,15 +45,7 @@ DepthWizard_TerraFly_SIH2026/
 ├── LICENSE                            # ⚖️ MIT Open Source License
 ├── README.md                          # 📖 Comprehensive project guide
 │
-├── Presentation_and_Pitch/            # 🎯 SIH 2026 Slide deck, Playbooks, and Defense Scripts
-│   ├── TerraFly_SIH2026_Pitch_Script.pdf   # 📄 Complete Judge Pitch Script (6 structured sections)
-│   ├── TerraFly_SIH_Editable_V2_Official_Logo.pptx # 📊 Official Presentation Slides
-│   ├── TerraFly_SIH_Winning_and_Presentation_Playbook.pdf
-│   ├── TEAM_TEACHING_GUIDE.pdf
-│   ├── TERRAFLY_TERMS_COMPLETE_GUIDE.pdf
-│   ├── TerraFly_Source_to_System_Atlas.pdf
-│   └── TerraFly_Zero_to_Ownership_Bootcamp.pdf
-│
+
 ├── sample_data/                       # 🏔️ Bundled satellite imagery & DEM data for instant demo
 │   ├── terrafly_terrain_demo_imagery.tif    # Georeferenced Optical Sentinel-style image
 │   ├── terrafly_terrain_demo_dem.tif        # Georeferenced Metric Elevation DEM (SRTM)
@@ -69,8 +62,12 @@ DepthWizard_TerraFly_SIH2026/
 │
 ├── frontend/                          # 🌐 WebGL / Three.js 3D Flythrough Dashboard
 │   ├── dist/                          # Pre-compiled high-performance production build
+|   |      └──index.html                
 │   └── src/                           # React, TypeScript, Three.js 3D Viewer & Drone Flight
-│
+|         ├──App.tsv
+|         ├──App.test.tsv 
+|         ├──main.tsv
+|         └──styles.css   
 ├── docs/                              # 📚 Scientific documentation, QA, and Architecture
 │   ├── JUDGE_QA.md                    # 🗣️ Defense answers to deep technical questions
 │   ├── DEMO_SCRIPT.md                 # ⏱️ 2-Minute live demo walkthrough
@@ -95,3 +92,7 @@ DepthWizard_TerraFly_SIH2026/
 
 ## ⚖️ License
 This project is licensed under the MIT License - see the [LICENSE] file for details.
+
+
+
+
